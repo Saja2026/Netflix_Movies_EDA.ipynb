@@ -9,7 +9,7 @@ This project performs an Exploratory Data Analysis (EDA) on Netflix's catalog (`
 * **Matplotlib** (Data visualization)
 
 ## Key Objectives
-* Filter the dataset to isolate movies released between 1990 and 1999.
+* Filter the dataset to extract movies released between 1990 and 1999.
 * Visualize the distribution of movie durations to identify the most frequent runtime.
 * Analyze action movies from the 1990s to determine how many qualify as short films (duration < 90 minutes).
 
